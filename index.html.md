@@ -1,5 +1,6 @@
 ---
 layout: null
+permalink: /wiki/
 ---
 <!DOCTYPE html>
 <meta charset="utf-8">
