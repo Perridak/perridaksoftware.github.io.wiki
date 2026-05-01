@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Page Not Found
+title: Wiki
 ---
 
 # Welcome to the Perridak Software wiki!
