@@ -1,1 +1,1 @@
-[Back](blog)
+[Back](Owner's Blog)
