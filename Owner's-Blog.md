@@ -1,1 +1,1 @@
-13-May-2026 (My personal, self-inflicted, AI hell)
+13-May-2026 [My Personal, Self-Inflicted, AI Hell](blog_20260513)
